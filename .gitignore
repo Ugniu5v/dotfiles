@@ -1,0 +1,14 @@
+# --- dotfiles repo (symlink farm, work-tree = ~/dotfiles) ---
+# secrets / machine-local state
+opencode/service.json
+opencode/.caveman-active
+opencode/.caveman-mode-log.jsonl
+opencode/.caveman-opencode-ownership.json
+opencode/.backup-pstack-commands/
+opencode/*.bak
+opencode/*.pre-pstack-guide
+# editor / plugin leftovers
+nvim/lua/plugins/*.backup
+nvim/lua/plugins/*.disabled
+# os junk
+.DS_Store
