@@ -65,3 +65,6 @@ export PATH="$PATH:/Users/ugnius/.lmstudio/bin"
 # dotfiles: repo at ~/dotfiles, linked into place
 alias dot='git -C $HOME/dotfiles'
 
+# Opencode shortcut
+alias oc="opencode"
+

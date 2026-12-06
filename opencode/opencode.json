@@ -7,7 +7,8 @@
   "plugins": [
     "@dietrichgebert/ponytail",
     "@auron-labs/opencode-impeccable",
-    "github:michael-denyer/pstack-claude#main"
+    "github:michael-denyer/pstack-claude#main",
+    "opencode-mobile-notifications"
   ],
   "permissions": [
     {
@@ -210,5 +211,8 @@
   },
   "instructions": [
     "~/.config/opencode/pstack-models.md"
+  ],
+  "skills": [
+    "~/academic-research-skills"
   ]
 }
