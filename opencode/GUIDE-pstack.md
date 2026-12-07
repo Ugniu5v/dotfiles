@@ -63,10 +63,10 @@ returns its base directory. If a run looks confused about tools, load
 | `judgment and prose` | `opencode-go/deepseek-v4.1-flash#max` |
 | `strongest judgment` | `opencode-go/kimi-k3.1-pro#max` |
 | `arena runners` | `opencode-go/deepseek-v4.1-flash#max, opencode-go/muse-spark-1.3-contributor#high, opencode-go/mimo-v2.6-flash` |
-| `arena cross-judge pool` | `opencode-go/glm-5.3#max` |
-| `swarm workers` | `opencode-go/muse-spark-1.3-contributor#high` |
-| `interrogate reviewers` | `opencode-go/deepseek-v4.1-flash#max, opencode-go/mimo-v2.6-flash` |
-| `thermos reviewers` | `opencode-go/deepseek-v4.1-flash#max` |
+| `arena cross-judge pool` | `opencode-go/hy4-flash#high, opencode-go/muse-spark-1.3-contributor#high, opencode-go/deepseek-v4.1-flash#max` |
+| `swarm workers` | `opencode-go/deepseek-v4.1-flash#high` |
+| `interrogate reviewers` | `opencode-go/deepseek-v4.1-flash#max, opencode-go/hy4-flash#high, opencode-go/muse-spark-1.3-contributor#high` |
+| `thermos reviewers` | `opencode-go/deepseek-v4.1-flash#max, opencode-go/hy4-flash#high` |
 | `no-comments reviewer` | `opencode-go/deepseek-v4.1-flash#high` |
 | `default effort` | `session` (inherits the parent's level) |
 
