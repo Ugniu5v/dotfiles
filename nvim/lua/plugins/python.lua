@@ -11,7 +11,6 @@ return {
                 autoImportCompletions = true,
                 useLibraryCodeForTypes = true,
                 diagnosticMode = "workspace",
-                stubPath = vim.fn.expand("$HOME/.config/nvim/stubs"),
               },
             },
           },

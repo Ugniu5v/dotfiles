@@ -24,9 +24,9 @@ map("v", "J", "", opts)
 map("v", "K", "", opts)
 
 -- LSP keymaps (additional to defaults)
-map("n", "<leader>lr", "<cmd>LspRestart<cr>", { desc = "Restart LSP", noremap = true, silent = true })
-map("n", "<leader>li", "<cmd>LspInfo<cr>", { desc = "LSP Info", noremap = true, silent = true })
-map("n", "<leader>ll", "<cmd>LspLog<cr>", { desc = "LSP Log", noremap = true, silent = true })
+map("n", "<leader>lr", "<cmd>lsp restart<cr>", { desc = "Restart LSP", noremap = true, silent = true })
+map("n", "<leader>li", "<cmd>checkhealth vim.lsp<cr>", { desc = "LSP Info", noremap = true, silent = true })
+map("n", "<leader>ll", "<cmd>lua vim.cmd.tabnew(vim.lsp.log.get_filename())<cr>", { desc = "LSP Log", noremap = true, silent = true })
 
 -- Code actions
 map("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "Code Action", noremap = true, silent = true })
