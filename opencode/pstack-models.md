@@ -29,6 +29,7 @@ swarm workers: opencode-go/deepseek-v4.1-flash#high
 interrogate reviewers: opencode-go/deepseek-v4.1-flash#max, opencode-go/hy4-flash#high, opencode-go/muse-spark-1.3-contributor#high
 thermos reviewers: opencode-go/deepseek-v4.1-flash#max, opencode-go/hy4-flash#high
 no-comments reviewer: opencode-go/deepseek-v4.1-flash#high
+trail reviewer: opencode-go/kimi-k3.1-pro#max
 
 default effort: session
 session hook: on

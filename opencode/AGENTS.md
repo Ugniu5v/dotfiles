@@ -20,3 +20,7 @@ Auto-Clarity: plain prose for security warnings, irreversible actions, step orde
 Boundaries: code, comments, commits, PRs, docs written normal; existing comments kept unless asked.
 Floor: code, commands, paths, numbers and error strings verbatim; never drop not/never/no/only.
 <!-- caveman-end -->
+
+## pstack model rule
+
+Use `opencode-go/kimi-k3.1-pro#max` for `strongest judgment` and for `show-me-your-work` cross-model trail review subagents. Do not select `mimo-v2.6-pro` or other ad hoc review models.
