@@ -17,19 +17,18 @@ on. The pstack OpenCode plugin reads only this sheet.
 Role values use OpenCode model IDs from `opencode models`, on the provider this
 session is billed to. No Claude model is required anywhere.
 
-feature, refactoring: opencode-go/deepseek-v4.1-flash#max
-bug-fix: opencode-go/deepseek-v4.1-flash#max
-perf-issue: opencode-go/deepseek-v4.1-flash#max
-hillclimb: opencode-go/deepseek-v4.1-flash#max
-judgment and prose: opencode-go/deepseek-v4.1-flash#max
-strongest judgment: opencode-go/kimi-k3.1-pro#max
-arena runners: opencode-go/deepseek-v4.1-flash#max, opencode-go/muse-spark-1.3-contributor#high, opencode-go/mimo-v2.6-flash
-arena cross-judge pool: opencode-go/hy4-flash#high, opencode-go/muse-spark-1.3-contributor#high, opencode-go/deepseek-v4.1-flash#max
-swarm workers: opencode/subq-savant-1.4-free#max
-interrogate reviewers: opencode-go/deepseek-v4.1-flash#max, opencode-go/hy4-flash#high, opencode-go/muse-spark-1.3-contributor#high
-thermos reviewers: opencode-go/deepseek-v4.1-flash#max, opencode-go/hy4-flash#high
-no-comments reviewer: opencode-go/deepseek-v4.1-flash#high
-trail reviewer: opencode-go/kimi-k3.1-pro#max
+feature, refactoring: opencode-go/deepseek-v4.1-flash
+bug-fix: opencode-go/deepseek-v4.1-flash
+perf-issue: opencode-go/deepseek-v4.1-flash
+hillclimb: opencode-go/deepseek-v4.1-flash
+judgment and prose: opencode-go/deepseek-v4.1-flash
+strongest judgment: opencode-go/kimi-k3.1-pro
+arena runners: opencode-go/deepseek-v4.1-flash, opencode-go/muse-spark-1.3-contributor, opencode-go/mimo-v2.6-flash
+arena cross-judge pool: opencode-go/hy4-flash, opencode-go/muse-spark-1.3-contributor, opencode-go/deepseek-v4.1-flash
+swarm workers: opencode/subq-savant-1.4-free
+interrogate reviewers: opencode-go/deepseek-v4.1-flash, opencode-go/hy4-flash, opencode-go/muse-spark-1.3-contributor
+thermos reviewers: opencode-go/deepseek-v4.1-flash, opencode-go/hy4-flash
+no-comments reviewer: opencode-go/deepseek-v4.1-flash
+trail reviewer: opencode-go/kimi-k3.1-pro
 
-default effort: session
 session hook: on
