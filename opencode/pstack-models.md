@@ -25,7 +25,7 @@ judgment and prose: opencode-go/deepseek-v4.1-flash
 strongest judgment: opencode-go/kimi-k3.1-pro
 arena runners: opencode-go/deepseek-v4.1-flash, opencode-go/muse-spark-1.3-contributor, opencode-go/mimo-v2.6-flash
 arena cross-judge pool: opencode-go/hy4-flash, opencode-go/muse-spark-1.3-contributor, opencode-go/deepseek-v4.1-flash
-swarm workers: opencode/subq-savant-1.4-free
+swarm workers: opencode-go/deepseek-v4.1-flash
 interrogate reviewers: opencode-go/deepseek-v4.1-flash, opencode-go/hy4-flash, opencode-go/muse-spark-1.3-contributor
 thermos reviewers: opencode-go/deepseek-v4.1-flash, opencode-go/hy4-flash
 no-comments reviewer: opencode-go/deepseek-v4.1-flash
